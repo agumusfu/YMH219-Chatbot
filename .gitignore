@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+publish/
+*.exe
+*.dll
+*.pdb
+*.zip
+.env
+appsettings.local.json
+secrets.json
+*.key
+!docs/
